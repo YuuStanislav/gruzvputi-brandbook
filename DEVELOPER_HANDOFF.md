@@ -4,6 +4,8 @@
 
 - [Заказ без откликов: три статуса](https://yustanislav.github.io/gruzvputi-brandbook/brand/10-motion/empty-responses.html): отдельные иллюстрации, тексты, действия и сравнение мобильного/десктопного вида. [Правила реализации и PNG](brand/12-empty-states/README.md), [промпты иллюстраций](brand/12-empty-states/PROMPTS.md).
 
+- [Карта маршрута 2ГИС](https://yustanislav.github.io/gruzvputi-brandbook/brand/14-route-map/route-map.html): превью с расстоянием в форме заказа, у клиента и у перевозчика, светлая и тёмная темы. [Правила](brand/14-route-map/README.md), [постановка для разработчика](brand/14-route-map/TASK.md).
+
 - [Брендбук](https://yustanislav.github.io/gruzvputi-brandbook/).
 - [Заказы и отклики](https://yustanislav.github.io/gruzvputi-brandbook/brand/10-motion/orders.html): интерактивный прототип по референсам пользователя, в стилистике «Груз в пути».
 - [Калькулятор](https://yustanislav.github.io/gruzvputi-brandbook/brand/10-motion/truck.html#calculator-motion): адреса → маршрут → машина → пример цены.
