@@ -9,7 +9,7 @@
 - [Список заказов](https://yustanislav.github.io/gruzvputi-brandbook/brand/10-motion/orders.html?v=pages-2)
 - [Отдельная страница заказа](https://yustanislav.github.io/gruzvputi-brandbook/brand/10-motion/order.html?id=1)
 - [Мобильный пример на большом экране](https://yustanislav.github.io/gruzvputi-brandbook/brand/10-motion/orders.html?view=mobile)
-- [Репозиторий](https://github.com/YuStanislav/gruzvputi-brandbook)
+- [Репозиторий](https://github.com/YuuStanislav/gruzvputi-brandbook)
 
 **Исходники:**
 
